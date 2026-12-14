@@ -1,5 +1,5 @@
 ## Hi there 👋
-![C++](banner2.gif)
+![С++](./banner2.gif)
 
 
 
