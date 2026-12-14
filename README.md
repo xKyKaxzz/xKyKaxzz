@@ -1,4 +1,7 @@
 ## Hi there 👋
+![C++](banner2.gif)
+
+
 
 <!--
 **xKyKaxzz/xKyKaxzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
