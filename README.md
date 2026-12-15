@@ -1,5 +1,8 @@
 ## Hi there 👋
-![С++](./banner2.gif)
+<p align="center">
+  <img src="https://i.ibb.co/HpPP0fbh/banner2.gif" alt="banner">
+</p>
+
 
 
 
